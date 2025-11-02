@@ -451,9 +451,3 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - **Documentation**: [Full Documentation](https://github.com/mahajanankur/boxq/docs)
 - **Issues**: [GitHub Issues](https://github.com/mahajanankur/boxq/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/mahajanankur/boxq/discussions)
-
-## 🙏 Acknowledgments
-
-- AWS SQS team for the excellent service
-- BBC for the original sqs-consumer inspiration
-- Open source community for feedback and contributions
